@@ -1,7 +1,7 @@
 # Minnesota COVID Reports
 
 
-Report last run: 2026-11-25 15:58:45
+Report last run: 2026-11-30 17:20:52
 
 ## Introduction
 
